@@ -1,0 +1,22 @@
+{
+  "name": "carla-bordon-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio profesional de Carla Bordon - Enfermera Profesional",
+  "main": "index.html",
+  "scripts": {
+    "build:sass": "bin\\dart-sass\\sass.bat scss/main.scss css/style.css",
+    "watch:sass": "bin\\dart-sass\\sass.bat --watch scss/main.scss:css/style.css"
+  },
+  "keywords": [
+    "portfolio",
+    "nurse",
+    "enfermera",
+    "bootstrap",
+    "sass"
+  ],
+  "author": "Carla Bordon",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.77.8"
+  }
+}
